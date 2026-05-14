@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/ClothingStoreApp.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/Payment.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/PaymentDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/BrandDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/CategoryDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/ColorDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/SizeDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/CustomerDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/ProductDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/ProductVariantDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/OrderDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/OrderItemDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/CartDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/CartItemDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/WishlistDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/WishlistItemDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/LoginForm.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/WelcomeForm.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/RegisterForm.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/ProductsForm.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/Wishlist.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/Session.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/CartForm.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/WishlistForm.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/OrdersForm.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/PaymentForm.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/BrandsForm.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/AdminOrdersForm.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/AdminStockForm.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/AdminCustomersForm.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/AdminReportsForm.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/AdminProductsForm.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/WishlistItem.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/Cart.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/ClothingStoreApp/src/clothingstoreapp/DBConnection.java</file>
+        </group>
+    </open-files>
+</project-private>
